@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Da Classes en JaVaScRiPt</title>
+</head>
+
+<body>
+    <p id="output"></p>
+    <script>
+        class student {
+            constructor(name, age, year, hobby, mostunlikedcodingteacher) {
+                this.name = name
+                this.age = age
+                this.year = year
+                this.hobby = hobby
+                this.mostunlikedcodingteacher = mostunlikedcodingteacher
+            }
+            displayInfo(){
+                document.getElementById("output").innerHTML = "My name is " + this.name + "and I am " + this.age + ".I am in " + this.year + "and my hobby is " + this.hobby + ".My most disliked coding teacher is " + this.mostunlikedcodingteacher
+            }
+        }
+        student1=new student ("Yashriya", 14, "year 9", "basketball and dance and roasting my coding teacher", "FMO")
+        student1.displayInfo()
+    </script>
+</body>
+
+</html>
